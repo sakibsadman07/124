@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="theme-color" content="#312e81" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Class routine for Rajshahi Government Survey Institute, 1st Semester 2026.">
+  <link rel="manifest" href="./manifest.json">
+  <title>Class Routine 2026</title>
+  <script>
+    try {
+      var accent = JSON.parse(localStorage.getItem("accent") || "null");
+      if (accent && accent.length === 2) {
+        document.documentElement.style.setProperty("--a1", accent[0]);
+        document.documentElement.style.setProperty("--a2", accent[1]);
+      }
+      var perf = localStorage.getItem("perf");
+      if (perf === "lite") document.documentElement.classList.add("lite");
+    } catch (_) {}
+  </script>
+  <style>
+    :root {
+      --a1:#4f46e5; --a2:#0ea5e9;
+      --text:#12162b; --muted:#4a5270;
+      --card:rgba(255,255,255,.6); --chip:rgba(255,255,255,.55);
+      --border:rgba(255,255,255,.65);
+      --shadow:0 12px 32px rgba(20,28,60,.12),inset 0 1px rgba(255,255,255,.45);
+      color-scheme:light dark;
+    }
+    * { box-sizing:border-box }
+    html { scroll-behavior:smooth }
+    body {
+      margin:0; min-height:100vh; color:var(--text);
+      font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",
+        "Kohinoor Bangla","Bangla Sangam MN","Nirmala UI",sans-serif;
+      background:#dce6f5;
+    }
+    html[lang="bn"] body { letter-spacing:0; line-height:1.55 }
+    .background {
+      position:fixed; inset:0; z-index:-2;
+      /* Replace this placeholder with your own <=200 KB, 1080 px-wide base64 JPEG:
+         background-image:url("data:image/jpeg;base64,PASTE_YOUR_BASE64_HERE"); */
+      background-image:url("data:image/jpeg;base64,");
+      background-size:cover; background-position:center;
+      background-color:#c9d4e6;
+    }
+    .background:after {
+      content:""; position:absolute; inset:0;
+      background:linear-gradient(180deg,rgba(255,255,255,.4),rgba(255,255,255,.26) 45%,rgba(255,255,255,.46));
+    }
+    @media(prefers-color-scheme:dark) {
+      body { --text:#f1f3fb; --muted:#aab2cc; --card:rgba(255,255,255,.08);
+        --chip:rgba(255,255,255,.1); --border:rgba(255,255,255,.18);
+        --shadow:0 12px 32px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.12); background:#111426 }
+      .background:after { background:linear-gradient(180deg,rgba(5,8,22,.7),rgba(5,8,22,.6) 50%,rgba(5,8,22,.74)) }
+    }
+    html.lite .background:after { background:linear-gradient(180deg,rgba(255,255,255,.72),rgba(255,255,255,.64)) }
+    @media(prefers-color-scheme:dark) { html.lite .background:after { background:linear-gradient(180deg,rgba(5,8,22,.86),rgba(5,8,22,.82)) } }
+    .wrap { width:min(100%,560px); margin:auto; padding:0 12px calc(116px + env(safe-area-inset-bottom)) }
+    .glass { background:var(--card); backdrop-filter:blur(14px) saturate(140%);
+      -webkit-backdrop-filter:blur(14px) saturate(140%); border:1px solid var(--border);
+      box-shadow:var(--shadow) }
+    html.lite .glass { backdrop-filter:none!important; -webkit-backdrop-filter:none!important;
+      background:rgba(255,255,255,.9) }
+    @media(prefers-color-scheme:dark) { html.lite .glass { background:rgba(26,28,46,.94) } }
+    header.hero { margin:0 -12px; padding:calc(14px + env(safe-area-inset-top)) 16px 42px;
+      color:white; border-radius:0 0 30px 30px;
+      background:linear-gradient(125deg,color-mix(in srgb,var(--a1) 82%,transparent),
+        color-mix(in srgb,var(--a2) 78%,transparent)); }
+    html.lite header.hero { background:linear-gradient(125deg,var(--a1),var(--a2)) }
+    .controls { display:flex; justify-content:flex-end; align-items:center; gap:8px; margin-bottom:16px }
+    button { font:inherit; color:inherit; cursor:pointer }
+    .round,.seg button,.day,.tab,.smallbtn,.primary { border:0 }
+    .round { width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.2);color:white }
+    .round.active { background:white;color:var(--a1) }
+    .seg { display:flex;padding:3px;border-radius:999px;background:rgba(255,255,255,.18) }
+    .seg button { padding:6px 9px;border-radius:999px;background:transparent;color:white;font-size:12px }
+    .seg button.active { background:white;color:#28234d }
+    h1 { font-size:22px;line-height:1.18;margin:0 0 7px;font-weight:800;text-shadow:0 1px 8px #0002 }
+    .institute.bn { font-size:21px }
+    .title { font-size:1.15rem;font-weight:650;margin:0 0 12px }
+    .chips { display:flex;gap:7px;overflow:auto;white-space:nowrap;padding:2px 0 10px;scrollbar-width:none }
+    .chip { background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.28);
+      padding:6px 10px;border-radius:999px;font-size:12px }
+    .datepill { display:inline-block;padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.2);font-size:13px }
+    .sentinel { height:1px }
+    .daybar { position:sticky;top:calc(8px + env(safe-area-inset-top));z-index:3;
+      margin:-24px 2px 16px;padding:5px;border-radius:20px;display:grid;grid-template-columns:repeat(5,1fr);
+      overflow:hidden }
+    .day { background:transparent;padding:11px 2px;border-radius:16px;color:var(--muted);position:relative;z-index:1 }
+    .day.selected { background:linear-gradient(110deg,var(--a1),var(--a2));color:white }
+    .day.dot:after { content:"";display:block;width:5px;height:5px;border-radius:50%;
+      background:var(--a1);margin:3px auto -8px }
+    .day.selected:after { background:white }
+    .headingrow { display:flex;justify-content:space-between;align-items:center;margin:18px 2px 10px }
+    h2 { font-size:20px;margin:0 }
+    .muted { color:var(--muted) }
+    .banner { padding:14px;border-radius:22px;margin:8px 0 14px;border-left:4px solid var(--a1);
+      display:flex;align-items:center;gap:12px }
+    .banner .emoji { font-size:27px }
+    .banner.green { border-left-color:#16a34a }
+    .cards { display:grid;gap:10px }
+    .subject { position:relative;overflow:hidden;border-radius:22px;padding:12px;display:grid;
+      grid-template-columns:96px 1fr;gap:12px;border-left:5px solid var(--subject,#64748b);
+      background:linear-gradient(100deg,color-mix(in srgb,var(--subject,#64748b) 10%,var(--card)),var(--card)) }
+    .subject.live { border-color:#16a34a;box-shadow:0 0 0 1px #16a34a66,var(--shadow) }
+    .subject.finished { opacity:.5 }
+    .timebox { border-radius:16px;padding:9px 7px;text-align:center;
+      background:color-mix(in srgb,var(--subject,#64748b) 13%,transparent) }
+    .period { font-size:10px;letter-spacing:.05em;font-weight:750 }
+    .starttime { color:var(--subject,#64748b);font-size:17px;font-weight:800;margin:7px 0 }
+    .starttime small { font-size:10px }
+    .to { font-size:10px;color:var(--muted) }
+    .subject h3 { margin:2px 0 5px;font-size:15px;line-height:1.25 }
+    .teacher { font-size:12px;color:var(--muted);margin-bottom:8px }
+    .tags { display:flex;flex-wrap:wrap;gap:5px }
+    .tag { border-radius:999px;padding:4px 8px;font-size:11px;background:var(--chip);color:var(--muted) }
+    .tag.status { color:var(--a1);background:color-mix(in srgb,var(--a1) 12%,transparent) }
+    .tag.red { color:#ef4444;background:#ef44441a }
+    .tag.lab { color:var(--subject);background:color-mix(in srgb,var(--subject) 18%,transparent) }
+    .now { display:inline-block;background:#16a34a;color:white;border-radius:999px;padding:3px 7px;
+      font-size:9px;vertical-align:middle;animation:pulse 1.2s infinite }
+    @keyframes pulse { 50% { opacity:.55 } }
+    .free { border-radius:22px;padding:15px;text-align:center;color:var(--muted) }
+    .panel { padding:15px;border-radius:24px;margin:10px 0 }
+    .monthhead { display:flex;align-items:center;justify-content:space-between;margin-bottom:12px }
+    .smallbtn { border-radius:999px;background:var(--chip);padding:8px 11px }
+    .grid { display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center }
+    .weekday { font-size:11px;color:var(--muted);padding:5px 0 }
+    .cell { min-height:48px;border:0;border-radius:14px;background:transparent;position:relative;padding:5px 2px }
+    .cell.off,.weekday.off { opacity:.38 }
+    .cell.before { opacity:.4 }
+    .cell.today { outline:2px solid var(--a1) }
+    .cell.selected { color:white;background:linear-gradient(120deg,var(--a1),var(--a2)) }
+    .star { position:absolute;right:4px;top:0;font-size:9px }
+    .examdot { position:absolute;left:5px;top:4px;color:#ef4444;font-size:10px }
+    .dots { display:flex;gap:2px;justify-content:center;margin-top:4px }
+    .dots i { width:4px;height:4px;border-radius:50%;display:block }
+    .hint { font-size:11px;color:var(--muted);margin:12px 2px 0 }
+    .exam,.notice { padding:13px;border-radius:22px;border-left:5px solid var(--subject,var(--a1)) }
+    .exam { display:grid;grid-template-columns:60px 1fr;gap:12px }
+    .examdate { text-align:center;background:color-mix(in srgb,var(--subject) 13%,transparent);border-radius:14px;padding:7px }
+    .examdate b { display:block;font-size:22px;color:var(--subject) }
+    .notice { position:relative }
+    .notice h3 { margin:8px 0 5px }
+    .notice p { white-space:pre-wrap;margin:0;color:var(--muted);font-size:14px }
+    .notice img { width:100%;max-height:340px;object-fit:cover;border-radius:14px;margin-top:10px;cursor:zoom-in }
+    .unread { display:inline-block;width:7px;height:7px;border-radius:50%;background:#ef4444 }
+    .empty { text-align:center;padding:28px 12px;border-radius:22px;color:var(--muted) }
+    footer { margin-top:20px;padding:14px;border-radius:22px;text-align:center;font-size:12px }
+    .download { display:block;margin-bottom:12px;padding:11px;border-radius:999px;background:#171a2a;color:white;text-decoration:none;font-weight:700 }
+    .footrow { display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0 }
+    .link { color:var(--a1);font-weight:700;text-decoration:none }
+    .dash { border-top:1px dashed var(--border);margin:12px 0 }
+    .tabs { position:fixed;z-index:5;left:50%;transform:translateX(-50%);
+      bottom:calc(10px + env(safe-area-inset-bottom));width:min(calc(100% - 24px),520px);
+      border-radius:26px;padding:5px;display:grid;grid-template-columns:repeat(4,1fr) }
+    .tab { position:relative;background:transparent;color:var(--muted);border-radius:20px;
+      padding:8px 3px 6px;font-size:11px }
+    .tab.active { background:linear-gradient(120deg,var(--a1),var(--a2));color:white }
+    .tab svg { display:block;margin:0 auto 3px;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8 }
+    .badge { position:absolute;top:3px;right:19%;background:#ef4444;color:white;border-radius:99px;
+      min-width:15px;height:15px;font-size:9px;line-height:15px }
+    .offline,.toast { position:fixed;z-index:8;left:50%;transform:translateX(-50%);
+      bottom:calc(82px + env(safe-area-inset-bottom));border-radius:999px;padding:9px 13px;
+      background:#171a2a;color:white;font-size:12px;white-space:nowrap;display:none }
+    .toast { bottom:calc(132px + env(safe-area-inset-bottom));max-width:90vw;white-space:normal;text-align:center }
+    .popover { position:fixed;z-index:12;right:12px;top:60px;width:260px;padding:14px;border-radius:20px;display:none }
+    .swatches { display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 }
+    .swatch { height:34px;border:1px solid #fff8;border-radius:10px }
+    .lightbox { position:fixed;inset:0;background:#000e;z-index:20;display:none;align-items:center;justify-content:center;padding:20px }
+    .lightbox img { max-width:100%;max-height:90vh;object-fit:contain }
+    .modal { position:fixed;inset:0;background:#0008;z-index:15;display:none;align-items:center;justify-content:center;padding:16px }
+    .modalbox { width:min(100%,500px);padding:18px;border-radius:22px;max-height:85vh;overflow:auto }
+    input,textarea,select { width:100%;padding:10px;border:1px solid var(--border);border-radius:12px;
+      background:var(--chip);color:var(--text);font:inherit;margin:5px 0 10px }
+    textarea { min-height:90px }
+    .primary { border-radius:999px;padding:10px 14px;background:linear-gradient(120deg,var(--a1),var(--a2));color:white }
+    .actions { display:flex;gap:8px;flex-wrap:wrap }
+    @media(hover:hover) { .subject:hover { transform:translateY(-3px) } }
+    button:active { transform:scale(.96) }
+    @media(prefers-reduced-motion:reduce) { *,*:before,*:after { animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important } }
+  </style>
+</head>
+<body>
+<div class="background" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="hero">
+    <div class="controls">
+      <button class="round" id="bell" aria-label="Class-end reminders">♧</button>
+      <button class="round" id="palette" aria-label="Theme colours">🎨</button>
+      <div class="seg"><button id="en">EN</button><button id="bn">বাংলা</button></div>
+    </div>
+    <h1 id="institute"></h1>
+    <div class="title" id="pagetitle">Class Routine 2026</div>
+    <div class="chips"><span class="chip" id="semester"></span><span class="chip" id="startchip"></span><span class="chip" id="hours"></span></div>
+    <div class="datepill" id="datepill"></div>
+  </header>
+  <div class="sentinel"></div>
+  <nav class="daybar glass" id="daybar" aria-label="Class day selector"></nav>
+  <main id="main"></main>
+  <footer class="glass">
+    <a class="download" id="download" href="./Class_Routine.apk" download>📲 Download Android App</a>
+    <div class="footrow"><button class="smallbtn" id="adminBtn">🔐 Admin</button><button class="smallbtn" id="perfBtn">⚡ Performance: Auto</button></div>
+    <div class="dash"></div>
+    <div>Created by <a class="link" href="https://sakibsadman.xyz/" target="_blank" rel="noopener">Sakib Sadman</a></div>
+    <div class="footrow"><a class="link" href="https://sakibsadman.xyz/" target="_blank" rel="noopener">Contact: sakibsadman.xyz</a></div>
+    <div class="dash"></div>
+    <div>© 2026 Sakib Sadman. All rights reserved.</div>
+    <div id="visitnote" class="muted" hidden>Visits are counted anonymously.</div>
+  </footer>
+</div>
+<nav class="tabs glass" id="tabs"></nav>
+<div class="offline" id="offline">📴 Offline — showing saved data</div>
+<div class="toast" id="toast"></div>
+<div class="popover glass" id="popover"></div>
+<div class="lightbox" id="lightbox"><img alt="Notice photo"></div>
+<div class="modal" id="modal"><div class="modalbox glass" id="modalbox"></div></div>
+
+<script>
+(function () {
+  "use strict";
+  var days=["Sunday","Monday","Tuesday","Wednesday","Thursday"], shortDays=["Sun","Mon","Tue","Wed","Thu"];
+  var subjects={
+    "21011":{name:"Engineering Drawing",color:"#7c3aed"},
+    "25711":{name:"Bangla-1",color:"#dc2626"},"25712":{name:"English-1",color:"#2563eb"},
+    "25811":{name:"Social Science",color:"#d97706"},"25911":{name:"Mathematics-1",color:"#0d9488"},
+    "25912":{name:"Physics-1",color:"#db2777"},"26411":{name:"Civil Engineering Materials",color:"#4d7c0f"},
+    "26711":{name:"Basic Electricity",color:"#ea580c"}
+  };
+  var teachers={
+    ANA:{en:"Md. Anamul Haque",bn:"মোঃ আনামুল হক"},SR:{en:"Md. Shahinur Rahman",bn:"মোঃ শাহীনুর রহমান"},
+    ANS:{en:"Abdur Nur Sardar",bn:"আব্দুর নূর সরদার"},SH:{en:"Md. Saruar Hossain",bn:"মোঃ সরোয়ার হোসেন"},
+    MR:{en:"Md. Musfikur Rahman",bn:"মোঃ মুশফিকুর রহমান"},GA:{en:"Golam Azam",bn:"গোলাম আজম"}
+  };
+  var fallback={
+    Sunday:[{p:"1",code:"25912",t:"MR",room:"2203"},{p:"2",code:"26711",t:"ANA",room:"2203"},{p:"3",code:"25712",t:"ANS",room:"2203"},{p:"4",code:"25911",t:"SH",room:"2203"},{p:"5–7",code:"21011",t:"ANA",room:"3301 & 3302",lab:"Multi.P.B"}],
+    Monday:[{p:"1–3",code:"26711",t:"ANA",room:"2503",lab:"Lab"},{p:"4",code:"25911",t:"SH",room:"2203"},{p:"5–7",code:"25912",t:"MR",room:"2403",lab:"L+P/1"}],
+    Tuesday:[{p:"1–3",code:"26411",t:"GA",room:"2101",lab:"Lab"},{p:"4",code:"26711",t:"ANA",room:"2203"},{p:"5",code:"25912",t:"MR",room:"2203"},{p:"6",code:"25811",t:"SR",room:"2203"},{p:"7",code:"25711",t:"SR",room:"2203"}],
+    Wednesday:[{p:"1–2",code:"21011",t:"ANA",room:"3301 & 3302",lab:"Multi.P.B"},{p:"3",code:"26711",t:"ANA",room:"2203"},{p:"4",code:"26411",t:"GA",room:"2203"},{p:"5",code:"25911",t:"SH",room:"2203"},{p:"6",code:"25711",t:"SR",room:"2203"},{p:"7",code:null}],
+    Thursday:[{p:"1–3",code:"25911",t:"SH",room:"2203"},{p:"4",code:"25811",t:"SR",room:"2203"},{p:"5",code:"25912",t:"MR",room:"2203"},{p:"6",code:"26411",t:"GA",room:"2203"},{p:"7",code:"25712",t:"ANS",room:"2203"}]
+  };
+  var routine=fallback, exams=[], notices=[], config={}, lang=localStorage.getItem("lang") ||
+    ((navigator.language||"").toLowerCase().indexOf("bn")===0?"bn":"en");
+  var tab="routine", chosen=null, month=new Date(2026,10,1), selectedDate=null, registration=null;
+  var perfModes=["auto","lite","full"], perf=localStorage.getItem("perf")||"auto";
+  var bnDigits={"0":"০","1":"১","2":"২","3":"৩","4":"৪","5":"৫","6":"৬","7":"৭","8":"৮","9":"৯"};
+  function digits(s){return lang==="bn"?String(s).replace(/[0-9]/g,function(x){return bnDigits[x]}):String(s)}
+  function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+  function tr(en,bn){return lang==="bn"?bn:en}
+  function localDate(d,opts){try{return d.toLocaleDateString(lang==="bn"?"bn-BD":"en-US",opts)}catch(e){return d.toDateString()}}
+  function today0(){var d=new Date();d.setHours(0,0,0,0);return d}
+  function effective(){
+    var d=today0(), idx=d.getDay(), mins=(new Date().getHours()*60+new Date().getMinutes());
+    if(idx===5||idx===6||mins>=795){do{d.setDate(d.getDate()+1)}while(d.getDay()===5||d.getDay()===6)}
+    return d;
+  }
+  function dayName(d){return days[d.getDay()]||""}
+  function iso(d){return d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0")}
+  function periodTimes(p){
+    var a=String(p).split(/[–-]/), start=parseInt(a[0],10), end=parseInt(a[1]||a[0],10);
+    return [480+(start-1)*45,480+end*45];
+  }
+  function fmtTime(min){
+    var h=Math.floor(min/60), m=min%60, ap=h>=12?"PM":"AM", hh=h%12||12;
+    if(lang==="bn"){
+      var word=h<12?"সকাল":h<16?"দুপুর":h<19?"বিকাল":"রাত";
+      return word+" "+digits(hh+":"+String(m).padStart(2,"0"));
+    }
+    return hh+":"+String(m).padStart(2,"0")+" "+ap;
+  }
+  function duration(n){
+    if(lang==="bn") return n<60?digits(n)+" মিনিট":digits(Math.floor(n/60))+" ঘণ্টা"+(n%60?" "+digits(n%60)+" মিনিট":"");
+    return n<60?n+" min":Math.floor(n/60)+"h"+(n%60?" "+n%60+"m":"");
+  }
+  function countdown(n){
+    if(n<60)return tr(n+" min",digits(n)+" মিনিট");
+    if(n<1440)return tr(Math.floor(n/60)+"h "+n%60+"m",digits(Math.floor(n/60))+" ঘণ্টা "+digits(n%60)+" মিনিট");
+    return tr(Math.floor(n/1440)+"d "+Math.floor(n%1440/60)+"h",digits(Math.floor(n/1440))+" দিন "+digits(Math.floor(n%1440/60))+" ঘণ্টা");
+  }
+  function loadJson(name){
+    return fetch("./"+name,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()})
+      .then(function(x){return x}).catch(function(){return null});
+  }
+  function timeState(row,date){
+    var ts=periodTimes(row.p), now=new Date(), start=new Date(date);start.setHours(Math.floor(ts[0]/60),ts[0]%60,0,0);
+    var end=new Date(date);end.setHours(Math.floor(ts[1]/60),ts[1]%60,0,0);
+    var diffStart=Math.ceil((start-now)/60000), diffEnd=Math.ceil((end-now)/60000);
+    return {start:ts[0],end:ts[1],live:now>=start&&now<end,finished:now>=end,untilStart:diffStart,untilEnd:diffEnd};
+  }
+  function card(row,date,withStatus){
+    if(!row.code)return '<div class="free glass">☕ '+tr("Free period","ফ্রি পিরিয়ড")+' · '+tr("Period ","পিরিয়ড ")+esc(row.p)+'</div>';
+    var s=subjects[row.code]||{name:row.name||row.code,color:"#64748b"}, t=teachers[row.t]||{};
+    var state=timeState(row,date), ts=periodTimes(row.p), status="";
+    if(withStatus){
+      if(state.live) status='<span class="now">NOW</span> <span class="tag" style="color:#16a34a">'+tr("Ends in ","শেষ হতে ") +countdown(state.untilEnd)+'</span>';
+      else if(state.finished) status='<span class="tag">'+tr("Finished","শেষ")+'</span>';
+      else status='<span class="tag status">'+tr("Starts in ","")+countdown(Math.max(0,state.untilStart))+tr(""," পর শুরু")+'</span>';
+    }
+    return '<article class="subject glass '+(withStatus&&state.live?"live":"")+' '+(withStatus&&state.finished?"finished":"")+'" style="--subject:'+esc(s.color)+'">'+
+      '<div class="timebox"><div class="period">'+tr("PERIOD ","পিরিয়ড ")+esc(row.p)+'</div><div class="starttime">'+fmtTime(ts[0])+'</div><div class="to">TO</div><div class="starttime">'+fmtTime(ts[1])+'</div></div>'+
+      '<div><h3>'+esc(s.name)+(state.live&&withStatus?' <span class="now">NOW</span>':'')+'</h3>'+
+      '<div class="teacher">'+esc(lang==="bn"?(t.bn||row.teacher||""):(t.en||row.teacher||""))+'</div>'+
+      '<div class="tags"><span class="tag">'+duration((ts[1]-ts[0]))+'</span>'+
+      (row.room?'<span class="tag">Room '+esc(row.room)+'</span>':'')+
+      (row.lab?'<span class="tag lab">'+esc(row.lab)+'</span>':'')+status+'</div></div></article>';
+  }
+  function classesFor(d){return routine[dayName(d)]||[]}
+  function classRows(d,withStatus){return classesFor(d).map(function(r){return card(r,d,withStatus)}).join("")||'<div class="empty glass">'+tr("No classes scheduled","কোনো ক্লাস নির্ধারিত নেই")+'</div>'}
+  function allClassDaysAfter(date){
+    var d=new Date(date);d.setHours(0,0,0,0);
+    for(var i=0;i<15;i++){if(d.getDay()!==5&&d.getDay()!==6&&(routine[dayName(d)]||[]).some(function(r){return !!r.code}))return new Date(d);d.setDate(d.getDate()+1)}
+    return new Date(date);
+  }
+  function nextSubject(date){
+    var rows=classesFor(date).filter(function(r){return !!r.code}), now=new Date();
+    for(var i=0;i<rows.length;i++){var st=timeState(rows[i],date);if(!st.finished)return {row:rows[i],state:st}}
+    return null;
+  }
+  function banner(date,actualToday){
+    var n=nextSubject(date), now=new Date();
+    if(actualToday&&n&&n.state.live){
+      return '<div class="banner glass green"><span class="emoji">🟢</span><div><b>'+tr("Class now · ","এখন ক্লাস · ")+esc(subjects[n.row.code].name)+'</b><div class="muted">'+tr("Ends in ","শেষ হতে ")+countdown(n.state.untilEnd)+'</div></div></div>';
+    }
+    if(n){
+      var label=actualToday?tr("Next class · ","পরের ক্লাস · "):tr("First class · ","প্রথম ক্লাস · ");
+      return '<div class="banner glass"><span class="emoji">📚</span><div><b>'+label+esc(subjects[n.row.code].name)+'</b><div class="muted">'+tr("Starts in ","")+countdown(Math.max(0,n.state.untilStart))+'</div></div></div>';
+    }
+    return '<div class="banner glass"><span class="emoji">✅</span><b>'+tr("Today · All classes finished","আজ · সব ক্লাস শেষ")+'</b></div>';
+  }
+  function renderDays(){
+    var eff=effective(), defaultDay=chosen||dayName(eff), html="";
+    shortDays.forEach(function(s,i){var d=days[i], dot=(routine[d]||[]).some(function(r){return r.code});
+      html+='<button class="day '+(defaultDay===d?"selected ":"")+(dot?"dot":"")+'" data-day="'+d+'">'+tr(s,["রবি","সোম","মঙ্গল","বুধ","বৃহস্পতি"][i])+'</button>'});
+    document.getElementById("daybar").innerHTML=html;
+  }
+  function renderRoutine(){
+    var eff=effective(), d=chosen?new Date(eff):new Date(eff);
+    if(chosen){var delta=(days.indexOf(chosen)-eff.getDay()+7)%7;d.setDate(d.getDate()+delta)}
+    var isToday=iso(d)===iso(today0());
+    var next=iso(eff)!==iso(today0());
+    var head=localDate(d,{weekday:"long",day:"numeric",month:"long",year:"numeric"})+" · "+(isToday?tr("Today","আজ"):next&&dayName(d)===dayName(eff)?tr("Next","পরবর্তী"):tr("Class day","ক্লাসের দিন"));
+    document.getElementById("main").innerHTML='<div class="headingrow"><h2>'+esc(head)+'</h2></div>'+
+      (chosen?"" :banner(d,isToday))+'<section class="cards">'+classRows(d,isToday)+'</section>';
+  }
+  function examDate(e){var d=new Date(e.date+"T00:00:00");return isNaN(d)?null:d}
+  function renderExams(){
+    var now=today0(), list=exams.slice().sort(function(a,b){var da=examDate(a),db=examDate(b);return da-db});
+    var upcoming=list.filter(function(e){return examDate(e)>=now}), past=list.filter(function(e){return examDate(e)<now}).reverse();
+    list=upcoming.concat(past);
+    var html='<div class="headingrow"><h2>'+tr("Exam schedule","পরীক্ষার সময়সূচি")+'</h2><span class="muted">'+digits(upcoming.length)+' '+tr("upcoming","আসন্ন")+'</span></div><section class="cards">';
+    if(!list.length)html+='<div class="empty glass">📝 '+tr("No exams posted yet","এখনো কোনো পরীক্ষা প্রকাশিত হয়নি")+'</div>';
+    list.forEach(function(e){var d=examDate(e), past=d<now, diff=Math.round((d-now)/86400000), s=subjects[e.code]||{name:e.subject||"",color:"#4f46e5"};
+      var cd=past?tr("Finished","শেষ"):diff===0?tr("Today","আজ"):diff===1?tr("Tomorrow","আগামীকাল"):lang==="bn"?digits(diff)+" দিন পরে":"in "+diff+" days";
+      html+='<article class="exam glass '+(past?"finished":"")+'" style="--subject:'+esc(s.color)+'"><div class="examdate">'+localDate(d,{weekday:"short"})+'<b>'+digits(d.getDate())+'</b>'+localDate(d,{month:"short"})+'</div><div><h3>'+esc(s.name||e.subject||"Exam")+'</h3><div class="muted">'+esc(e.name||"")+'</div><div class="tags"><span class="tag">🕒 '+esc(e.time||"")+'</span>'+(e.room?'<span class="tag">Room '+esc(e.room)+'</span>':'')+'<span class="tag '+(diff<=3&&!past?"red":"status")+'">'+cd+'</span></div>'+(e.note?'<p class="muted">'+esc(e.note)+'</p>':'')+'</div></article>';
+    });
+    document.getElementById("main").innerHTML=html+'</section>';
+  }
+  function examsOn(date){return exams.filter(function(e){return e.date===iso(date)})}
+  function renderCalendar(){
+    var y=month.getFullYear(),m=month.getMonth(), first=new Date(y,m,1), daysIn=new Date(y,m+1,0).getDate();
+    var today=today0(), selected=selectedDate||effective(), html='<div class="panel glass"><div class="monthhead"><button class="smallbtn" data-month="-1">‹</button><b>'+localDate(month,{month:"long",year:"numeric"})+'</b><div><button class="smallbtn" data-today="1">'+tr("Today","আজ")+'</button> <button class="smallbtn" data-month="1">›</button></div></div><div class="grid">';
+    ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].forEach(function(x,i){html+='<div class="weekday '+(i>4?"off":"")+'">'+tr(x,["রবি","সোম","মঙ্গল","বুধ","বৃহ","শুক্র","শনি"][i])+'</div>'});
+    for(var i=0;i<first.getDay();i++)html+='<div></div>';
+    for(var n=1;n<=daysIn;n++){
+      var d=new Date(y,m,n), dn=dayName(d), off=d.getDay()>4, before=d<new Date(2026,9,11), dayRows=(routine[dn]||[]).filter(function(r){return r.code});
+      var colors=[];dayRows.forEach(function(r){var c=subjects[r.code]&&subjects[r.code].color;if(c&&colors.indexOf(c)<0)colors.push(c)});
+      var cls="cell"+(off?" off":"")+(before?" before":"")+(iso(d)===iso(today)?" today":"")+(iso(d)===iso(selected)?" selected":"");
+      html+='<button class="'+cls+'" data-date="'+iso(d)+'">'+(d.getFullYear()===2026&&d.getMonth()===9&&n===11?'<span class="star">★</span>':'')+(examsOn(d).length?'<span class="examdot">●</span>':'')+digits(n)+'<span class="dots">'+colors.slice(0,5).map(function(c){return '<i style="background:'+c+'"></i>'}).join("")+'</span></button>';
+    }
+    html+='</div><div class="hint">'+tr("Tap a date to see its routine · ★ first class day · 🔴 exam","তারিখে চাপ দিয়ে রুটিন দেখুন · ★ প্রথম ক্লাস · 🔴 পরীক্ষা")+'</div></div>';
+    var d=selectedDate||effective(), rows=classesFor(d).filter(function(r){return r.code}), ex=examsOn(d), start=new Date(2026,9,11);
+    html+='<div class="headingrow"><h2>'+localDate(d,{weekday:"long"})+' · '+localDate(d,{day:"numeric",month:"short"})+(iso(d)===iso(today)?" · "+tr("Today","আজ"):"")+'</h2></div>';
+    if(d<start) html+='<div class="empty glass">⏳ '+tr("Classes not started yet – First class: Sunday, 11 October 2026","ক্লাস এখনো শুরু হয়নি – প্রথম ক্লাস: রবিবার, ১১ অক্টোবর ২০২৬")+'</div>';
+    else if(d.getDay()>4)html+='<div class="empty glass">🌴 '+tr("Weekend – No classes on Friday & Saturday","সাপ্তাহিক ছুটি – শুক্রবার ও শনিবার ক্লাস নেই")+'</div>';
+    else{
+      html+='<p class="muted">'+digits(rows.length)+' '+tr("classes","টি ক্লাস")+' · '+digits(ex.length)+' '+tr("exams","টি পরীক্ষা")+'</p><section class="cards">';
+      ex.forEach(function(e){var s=subjects[e.code]||{name:e.subject||"",color:"#ef4444"};html+='<article class="exam glass" style="--subject:'+s.color+'"><div><b>'+esc(e.name||"Exam")+'</b></div><div>'+esc(s.name)+' · '+esc(e.time||"")+'</div></article>'});
+      html+=classRows(d,iso(d)===iso(today))+'</section>';
+    }
+    document.getElementById("main").innerHTML=html;
+  }
+  function noticeSeen(){try{return JSON.parse(localStorage.getItem("annSeen")||"[]")}catch(e){return []}}
+  function noticeId(n){return String(n.id||n.date||n.title||"")}
+  function renderNotices(){
+    var seen=noticeSeen(), sorted=notices.slice().sort(function(a,b){return Number(!!b.pinned)-Number(!!a.pinned)});
+    var html='<div class="headingrow"><h2>'+tr("Notices","নোটিশ")+'</h2></div><section class="cards">';
+    if(!sorted.length)html+='<div class="empty glass">📭 '+tr("No announcements yet","এখনো কোনো ঘোষণা নেই")+'</div>';
+    sorted.forEach(function(n){
+      var type=n.type||"Info", color=type==="Important"?"#ef4444":type==="Update"?"#16a34a":"#2563eb";
+      html+='<article class="notice glass" style="--subject:'+color+'"><div class="tags"><span class="tag '+(type==="Important"?"red":"")+'">'+esc(type)+'</span>'+(n.pinned?'<span class="tag">📌 '+tr("Pinned","পিন করা")+'</span>':'')+(n.date?'<span class="tag">'+esc(n.date)+'</span>':'')+(!seen.includes(noticeId(n))?'<span class="unread"></span>':'')+'</div><h3>'+esc(n.title)+'</h3><p>'+esc(n.body).replace(/\n/g,"<br>")+'</p>'+(n.photo?'<img loading="lazy" src="'+esc(n.photo)+'" alt="Notice photo" data-photo="'+esc(n.photo)+'">':'')+'</article>';
+    });
+    document.getElementById("main").innerHTML=html+'</section>';
+    window.setTimeout(function(){if(tab!=="notices")return;localStorage.setItem("annSeen",JSON.stringify(notices.map(noticeId)));renderTabs()},800);
+  }
+  function icon(name){var paths={Routine:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',Calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>',Exams:'<path d="M8 4H5a2 2 0 0 0-2 2v14h18V6a2 2 0 0 0-2-2h-3"/><path d="M8 3h8v4H8zM7 13l3 3 7-7"/>',Notices:'<path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/>'};
+    return '<svg viewBox="0 0 24 24" aria-hidden="true">'+paths[name]+'</svg>'}
+  function unreadCount(){var seen=noticeSeen();return notices.filter(function(n){return !seen.includes(noticeId(n))}).length}
+  function renderTabs(){
+    var names=["Routine","Calendar","Exams","Notices"], labels={en:names,bn:["রুটিন","ক্যালেন্ডার","পরীক্ষা","নোটিশ"]};
+    document.getElementById("tabs").innerHTML=names.map(function(n){return '<button class="tab '+(tab.toLowerCase()===n.toLowerCase()?"active":"")+'" data-tab="'+n.toLowerCase()+'">'+icon(n)+(lang==="bn"?labels.bn[names.indexOf(n)]:n)+(n==="Notices"&&unreadCount()?'<span class="badge">'+digits(unreadCount())+'</span>':'')+'</button>'}).join("");
+  }
+  function render(){
+    document.documentElement.lang=lang;
+    document.title=lang==="bn"?"ক্লাস রুটিন ২০২৬":"Class Routine 2026";
+    document.getElementById("en").classList.toggle("active",lang==="en");
+    document.getElementById("bn").classList.toggle("active",lang==="bn");
+    document.getElementById("institute").className="institute"+(lang==="bn"?" bn":"");
+    document.getElementById("institute").textContent=lang==="bn"?"রাজশাহী সরকারি সার্ভে ইনস্টিটিউট":"RAJSHAHI GOVERNMENT SURVEY INSTITUTE";
+    document.getElementById("pagetitle").textContent=lang==="bn"?"ক্লাস রুটিন ২০২৬":"Class Routine 2026";
+    document.getElementById("semester").textContent=tr("1st Semester","১ম সেমিস্টার");
+    document.getElementById("startchip").textContent=tr("Class start 11-10-2026","ক্লাস শুরু ১১-১০-২০২৬");
+    document.getElementById("hours").textContent=tr("8:00 AM – 1:15 PM","সকাল ৮:০০ – দুপুর ১:১৫");
+    var eff=effective();
+    document.getElementById("datepill").textContent=localDate(eff,{weekday:"long",day:"numeric",month:"long",year:"numeric"})+" · "+(iso(eff)===iso(today0())?tr("Today","আজ"):tr("Next class day","পরবর্তী ক্লাসের দিন"));
+    renderDays();renderTabs();
+    if(tab==="routine")renderRoutine();else if(tab==="calendar")renderCalendar();else if(tab==="exams")renderExams();else renderNotices();
+    document.getElementById("bell").classList.toggle("active",localStorage.getItem("notif")==="on"&&Notification.permission==="granted");
+  }
+  function toast(s){var el=document.getElementById("toast");el.textContent=s;el.style.display="block";setTimeout(function(){el.style.display="none"},2600)}
+  function switchTab(t){tab=t;window.scrollTo(0,0);render()}
+  document.getElementById("daybar").addEventListener("click",function(e){var d=e.target.getAttribute("data-day");if(d){chosen=d;render()}});
+  document.getElementById("tabs").addEventListener("click",function(e){var b=e.target.closest("[data-tab]");if(b)switchTab(b.getAttribute("data-tab"))});
+  document.getElementById("main").addEventListener("click",function(e){
+    var m=e.target.getAttribute("data-month"), d=e.target.getAttribute("data-date");
+    if(m){month.setMonth(month.getMonth()+parseInt(m,10));renderCalendar()}
+    if(d){selectedDate=new Date(+d.slice(0,4),+d.slice(4,6)-1,+d.slice(6,8));renderCalendar()}
+    if(e.target.hasAttribute("data-today")){selectedDate=today0();month=new Date(selectedDate.getFullYear(),selectedDate.getMonth(),1);renderCalendar()}
+    if(e.target.tagName==="IMG"&&e.target.getAttribute("data-photo")){document.querySelector("#lightbox img").src=e.target.getAttribute("data-photo");document.getElementById("lightbox").style.display="flex"}
+  });
+  document.getElementById("lightbox").onclick=function(){this.style.display="none"};
+  document.getElementById("en").onclick=function(){lang="en";localStorage.setItem("lang",lang);chosen=null;render()};
+  document.getElementById("bn").onclick=function(){lang="bn";localStorage.setItem("lang",lang);chosen=null;render()};
+  var swatches=[["#4f46e5","#0ea5e9"],["#059669","#14b8a6"],["#f97316","#ec4899"],["#db2777","#a855f7"],["#7c3aed","#d946ef"],["#0284c7","#06b6d4"],["#d97706","#f59e0b"],["#334155","#64748b"]];
+  function setAccent(a,b){document.documentElement.style.setProperty("--a1",a);document.documentElement.style.setProperty("--a2",b);localStorage.setItem("accent",JSON.stringify([a,b]));document.querySelectorAll('meta[name="theme-color"]').forEach(function(m){m.content=a});render()}
+  document.getElementById("palette").onclick=function(){
+    var p=document.getElementById("popover");p.style.display=p.style.display==="block"?"none":"block";
+    p.innerHTML='<b>'+tr("Theme colour","রঙ")+'</b><div class="swatches">'+swatches.map(function(s){return '<button class="swatch" data-a="'+s[0]+'" data-b="'+s[1]+'" style="background:linear-gradient(120deg,'+s[0]+','+s[1]+')"></button>'}).join("")+'</div><label>'+tr("Custom","নিজস্ব")+' <input id="customColor" type="color" value="'+getComputedStyle(document.documentElement).getPropertyValue("--a1").trim()+'"></label><button class="smallbtn" id="resetAccent">'+tr("Default","ডিফল্ট")+'</button>';
+  };
+  document.getElementById("popover").addEventListener("click",function(e){if(e.target.dataset.a)setAccent(e.target.dataset.a,e.target.dataset.b);if(e.target.id==="resetAccent")setAccent("#4f46e5","#0ea5e9")});
+  document.getElementById("popover").addEventListener("input",function(e){if(e.target.id==="customColor"){var a=e.target.value;setAccent(a,"#0ea5e9")}});
+  document.addEventListener("click",function(e){if(!e.target.closest("#popover")&&!e.target.closest("#palette"))document.getElementById("popover").style.display="none"});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.getElementById("popover").style.display="none";document.getElementById("modal").style.display="none";document.getElementById("lightbox").style.display="none"}});
+  var perfBtn=document.getElementById("perfBtn");
+  function updatePerf(){perfBtn.textContent="⚡ Performance: "+perf[0].toUpperCase()+perf.slice(1);document.documentElement.classList.toggle("lite",perf==="lite")}
+  perfBtn.onclick=function(){perf=perfModes[(perfModes.indexOf(perf)+1)%3];localStorage.setItem("perf",perf);updatePerf()};
+  updatePerf();
+  document.getElementById("bell").onclick=function(){
+    if(!("Notification" in window)){toast("Notifications are not supported on this device.");return}
+    if(localStorage.getItem("notif")==="on"){localStorage.setItem("notif","off");render();toast("Reminders are off");return}
+    Notification.requestPermission().then(function(p){if(p==="granted"){localStorage.setItem("notif","on");render();toast("🔔 Class-end reminders are ON");new Notification("Class-end reminders are on",{icon:"./icon-192.png"})}else toast("Notification permission was not granted")});
+  };
+  var modal=document.getElementById("modal"), modalbox=document.getElementById("modalbox");
+  document.getElementById("adminBtn").onclick=function(){
+    modalbox.innerHTML='<h2>Admin</h2><p class="muted">Publish JSON files to your GitHub Pages repository. Use a fine-grained token with only the required repository contents permission. It is kept in memory only.</p><label>GitHub owner<input id="owner"></label><label>Repository<input id="repo"></label><label>Branch<input id="branch" value="main"></label><label>Admin password<input id="adminPass" type="password" autocomplete="current-password"></label><label>GitHub token<input id="token" type="password" autocomplete="off"></label><div class="actions"><button class="primary" id="adminRoutine">Edit routine JSON</button><button class="primary" id="adminNotice">Post notice JSON</button><button class="smallbtn" id="closeModal">Close</button></div><p class="muted">Password verification requires a hash in config.json. Never put a reusable write token in a public page or repository.</p>';
+    modal.style.display="flex";
+  };
+  modal.onclick=function(e){if(e.target===modal)modal.style.display="none"};
+  modalbox.addEventListener("click",function(e){
+    if(e.target.id==="closeModal")modal.style.display="none";
+    if(e.target.id==="adminRoutine")editRoutine();
+    if(e.target.id==="adminNotice")postNotice();
+  });
+  function adminCreds(){
+    var pass=document.getElementById("adminPass").value, token=document.getElementById("token").value;
+    if(config.adminPasswordHash){
+      return crypto.subtle.digest("SHA-256",new TextEncoder().encode(pass)).then(function(buf){
+        var hex=Array.from(new Uint8Array(buf)).map(function(x){return x.toString(16).padStart(2,"0")}).join("");
+        if(hex!==config.adminPasswordHash)throw new Error("Incorrect admin password");
+        return token;
+      });
+    }
+    return Promise.reject(new Error("Set adminPasswordHash in config.json before using admin publishing."));
+  }
+  function ghPut(path,content,message){
+    var owner=document.getElementById("owner").value, repo=document.getElementById("repo").value, branch=document.getElementById("branch").value||"main";
+    return adminCreds().then(function(token){
+      var api="https://api.github.com/repos/"+encodeURIComponent(owner)+"/"+encodeURIComponent(repo)+"/contents/"+path;
+      return fetch(api,{headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json"}})
+        .then(function(r){return r.ok?r.json():null}).then(function(old){
+          return fetch(api,{method:"PUT",headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","Content-Type":"application/json"},
+            body:JSON.stringify({message:message,content:btoa(unescape(encodeURIComponent(content))),branch:branch,sha:old&&old.sha})});
+        }).then(function(r){if(!r.ok)throw new Error("GitHub API error "+r.status);return r.json()});
+    });
+  }
+  function editRoutine(){
+    var text=prompt("Paste the complete routine.json JSON:");
+    if(text===null)return;try{JSON.parse(text)}catch(e){toast("Invalid JSON");return}
+    ghPut("routine.json",text,"Update class routine").then(function(){toast("Routine published; refresh after Pages updates")}).catch(function(e){toast(e.message)});
+  }
+  function postNotice(){
+    var title=prompt("Notice title:");if(!title)return;var body=prompt("Notice text:")||"";
+    var arr=notices.slice();arr.push({id:String(Date.now()),type:"Info",title:title,body:body,date:iso(today0()),pinned:false});
+    ghPut("announcements.json",JSON.stringify(arr,null,2),"Post notice").then(function(){toast("Notice published")}).catch(function(e){toast(e.message)});
+  }
+  function checkEnds(){
+    if(localStorage.getItem("notif")!=="on"||!("Notification" in window)||Notification.permission!=="granted")return;
+    var d=today0(), rows=classesFor(d), now=new Date(), done=[];try{done=JSON.parse(localStorage.getItem("nDone")||"[]")}catch(e){}
+    rows.forEach(function(r,i){if(!r.code)return;var st=timeState(r,d), key=iso(d)+"-"+r.p;
+      if(st.finished&&st.untilEnd>=-5&&!done.includes(key)){
+        done.push(key);var idx=rows.findIndex(function(x){return x.code&&periodTimes(x.p)[0]>=periodTimes(r.p)[1]});
+        var next=idx>=0?rows[idx]:null, s=subjects[r.code]||{name:r.code};
+        var body=next?tr("Next: ","পরবর্তী: ")+(subjects[next.code]||{name:next.code}).name+" · "+fmtTime(periodTimes(next.p)[0])+" · Room "+(next.room||""):tr("No more classes today 🎉","আজ আর ক্লাস নেই 🎉");
+        var opts={body:body,icon:"./icon-192.png",badge:"./icon-192.png",vibrate:[250,120,250,120,450],tag:"class-end",renotify:true};
+        if(registration&&registration.showNotification)registration.showNotification(tr("Class ended: ","ক্লাস শেষ: ")+s.name,opts);
+        else if(!document.hidden)new Notification(tr("Class ended: ","ক্লাস শেষ: ")+s.name,opts);
+        if(!document.hidden&&navigator.vibrate)navigator.vibrate([250,120,250,120,450]);
+      }
+    });
+    localStorage.setItem("nDone",JSON.stringify(done.slice(-40)));
+  }
+  window.addEventListener("online",function(){document.getElementById("offline").style.display="none"});
+  window.addEventListener("offline",function(){document.getElementById("offline").style.display="block"});
+  window.addEventListener("focus",checkEnds);document.addEventListener("visibilitychange",checkEnds);
+  var touchX=0,touchY=0;
+  document.addEventListener("touchstart",function(e){touchX=e.touches[0].clientX;touchY=e.touches[0].clientY},{passive:true});
+  document.addEventListener("touchend",function(e){
+    var dx=e.changedTouches[0].clientX-touchX,dy=e.changedTouches[0].clientY-touchY;if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.3)return;
+    if(tab==="routine"){var d=chosen||dayName(effective()),i=days.indexOf(d)+(dx<0?1:-1);if(i>=0&&i<5){chosen=days[i];render()}}
+    else if(tab==="calendar"){month.setMonth(month.getMonth()+(dx<0?1:-1));renderCalendar()}
+  },{passive:true});
+  Promise.all(["routine.json","exams.json","announcements.json","config.json"].map(loadJson)).then(function(data){
+    if(data[0]){routine=data[0].days||data[0].routine||data[0];if(data[0].subjects)subjects=data[0].subjects;if(data[0].teachers)teachers=data[0].teachers}
+    if(data[1])exams=Array.isArray(data[1])?data[1]:(data[1].exams||[]);
+    if(data[2])notices=Array.isArray(data[2])?data[2]:(data[2].announcements||[]);
+    if(data[3])config=data[3];
+    if(config.firebaseUrl){document.getElementById("visitnote").hidden=false;try{fetch(config.firebaseUrl.replace(/\/$/,"")+"/visits.json",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({at:Date.now()})})}catch(e){}}
+    render();
+  });
+  render();setInterval(function(){render();checkEnds()},10000);
+  if("serviceWorker" in navigator){
+    navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).then(function(reg){registration=reg;reg.update()}).catch(function(){});
+    var hadController=!!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener("controllerchange",function(){if(hadController&&!sessionStorage.getItem("swReloaded")){sessionStorage.setItem("swReloaded","1");location.reload()}});
+  }
+  var isApp=matchMedia("(display-mode: standalone)").matches||navigator.standalone||/; wv\)/i.test(navigator.userAgent);
+  if(isApp)document.getElementById("download").style.display="none";
+  if(!navigator.onLine)document.getElementById("offline").style.display="block";
+})();
+</script>
+</body>
+</html>
